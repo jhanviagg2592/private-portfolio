@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "degree": "Bachelor of Technology — Computer Science Engineering",
+      "institution": "Chandigarh Group of Colleges, Landran",
+      "location": "Mohali, India",
+      "start": "Nov 2021",
+      "end": "Jul 2025"
+    },
+    {
+      "degree": "Intermediate in Science (CBSE)",
+      "institution": "Rainbow School",
+      "location": "Saharanpur, India",
+      "start": "Apr 2020",
+      "end": "Apr 2021"
+    }
+  ],
+  "in_progress": [
+    {
+      "name": "Google Project Management Professional Certificate",
+      "provider": "Coursera",
+      "status": "In progress"
+    }
+  ]
+}

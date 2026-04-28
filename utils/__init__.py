@@ -1,0 +1,1 @@
+"""Portfolio rendering utilities."""

@@ -1,0 +1,45 @@
+{
+  "clusters": [
+    {
+      "label": "Workflow & Process",
+      "skills": [
+        "Workflow Automation",
+        "BPMN Process Modeling",
+        "Smart Process Automation (SPA)",
+        "Cross-departmental Coordination",
+        "Recurring Task Automation",
+        "Bottleneck Analysis"
+      ]
+    },
+    {
+      "label": "Tools & Platforms",
+      "skills": [
+        "Bitrix24 (CRM, Workflows, BI Builder)",
+        "Bitrix24 Calculation Blocks",
+        "SQL (BI Builder reporting queries)",
+        "MS Excel",
+        "Google Workspace",
+        "Kanban / Gantt / Planner views"
+      ]
+    },
+    {
+      "label": "Methodology",
+      "skills": [
+        "Agile (fundamentals)",
+        "Workflow Management",
+        "Process Performance Analytics",
+        "Process Compliance Monitoring"
+      ]
+    },
+    {
+      "label": "Soft Skills",
+      "skills": [
+        "Stakeholder Communication",
+        "Time Management",
+        "Organizational Skill",
+        "Cross-functional Liaison",
+        "Documentation"
+      ]
+    }
+  ]
+}

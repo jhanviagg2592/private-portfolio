@@ -1,0 +1,46 @@
+{
+  "summary": "Process-oriented analyst specializing in Bitrix24 automation, workflow optimization, and cross-functional operations. I support Agile teams to streamline CRM and internal processes, design automation rules, and deliver measurable improvements in cycle-time, task accuracy, and reporting visibility. I bridge business and technology teams — translating operational feedback into actionable process enhancements.",
+  "positions": [
+    {
+      "title": "Process Coordinator",
+      "company": "GAA Advisory",
+      "location": "Gurugram, India",
+      "start": "March 2025",
+      "end": "Present",
+      "summary": "Owning the end-to-end design and operation of business workflows in Bitrix24 — from process mapping to automation rules to performance analytics — across CRM, HR, Finance, and Legal.",
+      "groups": [
+        {
+          "label": "Process Design & Automation",
+          "bullets": [
+            "Map sequential and status-driven business processes using Bitrix24's Workflow Designer; document each as a reusable template.",
+            "Configure Smart Process Automations (SPAs) for scenarios including real-estate rental tracking, invoice follow-ups, and customer-complaint handling.",
+            "Set up automation rules and triggers for routine actions — task assignment, stage updates on Kanban boards, internal notifications — eliminating manual coordination."
+          ]
+        },
+        {
+          "label": "Task & Project Oversight",
+          "bullets": [
+            "Coordinate task delegation and progress tracking across Kanban, Gantt, and Planner views.",
+            "Manage workloads and time-tracking, balancing effort across the team to prevent backlog spikes.",
+            "Build recurring-task templates for daily, weekly, and monthly operational checks — saving manual scheduling time and enforcing process consistency."
+          ]
+        },
+        {
+          "label": "Cross-Departmental Coordination",
+          "bullets": [
+            "Bind Bitrix24 modules (CRM, Tasks, Calendar, Documents) into seamless workflows — for example, auto-generating document-prep tasks when CRM deals reach defined stages.",
+            "Serve as the central liaison between Sales, Operations, Legal, and Finance — facilitating policy guidance, communication via Bitrix24 chats and notifications, and alignment on process changes."
+          ]
+        },
+        {
+          "label": "Monitoring & Continuous Improvement",
+          "bullets": [
+            "Build process-performance reports in Bitrix24's BI Builder using custom SQL queries — turning raw CRM and task activity into weekly visibility for leadership.",
+            "Analyze workflows to identify inefficiencies and bottlenecks; iterate automation rules and routing to remove them.",
+            "Monitor processes for compliance with industry standards and internal policies."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "headline": "50+",
+    "headline_caption": "Workflows built in Bitrix24",
+    "intro": "An inventory of cross-functional workflows powering deal lifecycles, lead pipelines, billing cycles, HR, and operations at GAA Advisory — designed in Bitrix24's Workflow Designer and Smart Process Automation (SPA), with conditional branching, parallel execution, and stage-aware automation rules. Each item below is a distinct, individually-built workflow."
+  },
+  "categories": [
+    {
+      "slug": "deal",
+      "icon": "◆",
+      "title": "Deal Lifecycle",
+      "subtitle": "End-to-end project workflow from JID issuance to payment received — with three lifecycle phases and parallel follow-up sub-workflows.",
+      "size": "large",
+      "count_main": 18,
+      "count_extra_label": "+9 service variants",
+      "phases": [
+        {
+          "name": "Onboarding",
+          "workflows": ["JID Issued", "Project Brief"]
+        },
+        {
+          "name": "Execution",
+          "workflows": ["Location to Visit", "Site Visit", "Compile Report", "Partner Review", "Reworking"]
+        },
+        {
+          "name": "Closure",
+          "workflows": ["Draft Report", "Signed Report", "Bill Released", "Final Billed", "JID Closed", "Payment Received"]
+        }
+      ],
+      "follow_ups_label": "Follow-up sub-workflows",
+      "follow_ups": ["Preliminary Data", "GST", "EL", "Draft Report Follow-up", "Payment Follow-up"],
+      "service_types_label": "Adapted per 9 service types",
+      "service_types": [
+        "Land & Building",
+        "Plant & Machinery",
+        "Technical DD",
+        "Enterprise Valuation",
+        "TEV (Technical)",
+        "TEV (Finance)",
+        "SFA",
+        "Lender's Independent Engineer",
+        "ASM"
+      ]
+    },
+    {
+      "slug": "lead",
+      "icon": "◈",
+      "title": "Lead Pipeline",
+      "subtitle": "Inquiry-to-empanelment funnel — proposal cycle plus three drop reasons tracked separately for conversion analytics.",
+      "count_main": 7,
+      "phases": [
+        {
+          "name": "Pipeline Stages",
+          "workflows": ["Documents Required", "Proposal Preparation", "Proposal Sent", "Follow Up for Proposal"]
+        }
+      ],
+      "drop_reasons_label": "Drop Reasons",
+      "drop_reasons": ["Eligibility Criteria", "Quote High", "Other Reason"]
+    },
+    {
+      "slug": "invoice",
+      "icon": "△",
+      "title": "Invoice & Billing",
+      "subtitle": "Billing cycle workflows — initial invoicing plus tiered aging follow-ups that escalate cadence as invoices age.",
+      "count_main": 7,
+      "phases": [
+        {
+          "name": "Billing Cycle",
+          "workflows": ["New Invoice", "Update Total", "Document Create", "Sent to Client"]
+        }
+      ],
+      "aging_label": "Aging Follow-ups",
+      "aging": ["45+ days follow-up", "90+ days follow-up", "120+ days follow-up"],
+      "linked_case_study": {
+        "label": "See the case study →",
+        "slug": "invoice-followup",
+        "blurb": "The aging follow-up engine — self-escalating reminder cadence on top of Bitrix24."
+      }
+    },
+    {
+      "slug": "hr",
+      "icon": "◇",
+      "title": "HR Lifecycle",
+      "subtitle": "Employee lifecycle workflows from interview to resignation — with offer-letter and confirmation gates.",
+      "count_main": 6,
+      "phases": [
+        {
+          "name": "Employee Lifecycle",
+          "workflows": ["Onboarding", "Interview", "Offer Letter", "Joining", "Confirmation", "Resignation"]
+        }
+      ]
+    },
+    {
+      "slug": "empanelment",
+      "icon": "●",
+      "title": "Empanelment",
+      "subtitle": "Standalone workflow tracking partner / vendor empanelment status and document gates.",
+      "count_main": 1,
+      "is_single": true
+    },
+    {
+      "slug": "expense",
+      "icon": "◉",
+      "title": "Expense Reporting",
+      "subtitle": "Standalone workflow — migrated from Feed to SPA to unlock Bitrix24's native dashboard generation.",
+      "count_main": 1,
+      "is_single": true,
+      "linked_case_study": {
+        "label": "See the case study →",
+        "slug": "expense-spa-migration",
+        "blurb": "Architecture-first migration — Feed → SPA → auto-built dashboard."
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "workflow-1.jpg",
+      "caption": "Site Visit workflow — parallel execution by location (GGN / MUM), conditional preliminary-data checks, branching by service type. Built in Bitrix24 Workflow Designer."
+    },
+    {
+      "file": "workflow-2.jpg",
+      "caption": "Project Execution & Billing — location-based AD detail capture, approval gates, parallel branches for GST, mobilization advance, audit sheet, and invoice raise."
+    },
+    {
+      "file": "workflow-3.jpg",
+      "caption": "Closure & Invoice Release — expense finalization, signed-report release, raise-invoice gate, conditional client share, stage transition to closed."
+    }
+  ],
+  "techniques": [
+    "Conditional branching (if / else complex condition trees)",
+    "Parallel execution (concurrent branch evaluation)",
+    "Stage transitions and stage-driven automation rules",
+    "Custom CRM entity references and calculated fields",
+    "Cross-workflow triggers (one workflow firing another)",
+    "Webhook integration with external services (Apps Script, Gmail)",
+    "BI Builder analytics on SPA-resident data"
+  ]
+}

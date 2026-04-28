@@ -1,0 +1,37 @@
+{
+  "name": "Jhanvi Aggarwal",
+  "monogram": "JA",
+  "tagline": "Business Analyst · Process Automation · Workflow Design",
+  "value_prop": "I turn messy, manual operations into systemized, measurable workflows.",
+  "location": "Gurugram, India",
+  "email": "jhanviaggarwal4444@gmail.com",
+  "phone": "+91 75051 96231",
+  "linkedin_url": "https://www.linkedin.com/in/jhanvi-aggarwal-046149241/",
+  "linkedin_label": "linkedin.com/in/jhanvi-aggarwal-046149241",
+  "github_url": "",
+  "specialty_pills": [
+    "Bitrix24 SPA",
+    "BPMN & Workflow Modeling",
+    "Cross-functional Ops"
+  ],
+  "services": [
+    {
+      "icon": "◆",
+      "title": "Process Automation",
+      "description": "I design and ship workflows in Bitrix24 — automating CRM follow-ups, document handoffs, recurring tasks — so teams stop scheduling reminders by hand."
+    },
+    {
+      "icon": "◇",
+      "title": "Workflow Modeling",
+      "description": "I map sequential and status-driven business processes, identify bottlenecks, and translate operational pain points into structured automation rules."
+    },
+    {
+      "icon": "◈",
+      "title": "Stakeholder Translation",
+      "description": "I sit between operations, sales, legal, and finance — turning department-level needs into shared workflow logic everyone can follow."
+    }
+  ],
+  "about_now": "Building automation that lets a four-person ops team run like a ten-person one — currently inside Bitrix24 at GAA Advisory, focused on the deal, invoice, and HR pipelines.",
+  "about_next": "Pivoting toward Business Analyst and Product Operations roles in NCR's tech and consulting space — pursuing the Google Project Management Certificate and building case studies of every workflow I ship.",
+  "footer_note": "Designed and built in Streamlit · 2026"
+}
